@@ -1,0 +1,22 @@
+# 核心依赖（必须）
+akshare>=1.12.0          # A股数据
+yfinance>=0.2.36         # 美股/港股数据
+openai>=1.30.0           # LLM SDK（兼容 OpenAI API 格式）
+aiohttp>=3.9.0           # 异步 HTTP
+python-dotenv>=1.0.0     # 读取 .env 文件
+
+# IM 适配器（按需安装）
+python-telegram-bot>=21.0   # Telegram Bot
+slack-bolt>=1.18.0          # Slack Bot
+
+# 技术分析（可选增强）
+pandas>=2.0.0
+pandas-ta>=0.3.14b          # 更丰富的技术指标
+
+# 量化扩展（可选）
+# backtrader>=1.9.78          # 回测框架
+# vectorbt>=0.26.0            # 向量化回测
+
+# 工具
+python-dateutil>=2.8.2
+pytz>=2024.1
